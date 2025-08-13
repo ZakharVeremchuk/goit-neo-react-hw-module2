@@ -1,0 +1,12 @@
+.buttonArea {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+button {
+    border: 1px solid white
+}
